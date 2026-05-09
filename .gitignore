@@ -1,9 +1,11 @@
-# Secrets
+# Secrets — never commit
 .env
 .env.*
 !.env.example
-google_credentials.json
+secrets/
+*credentials*.json
 *.pem
+*.key
 
 # Python
 __pycache__/

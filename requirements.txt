@@ -19,6 +19,7 @@ redis==5.2.0
 # HTTP & external APIs
 httpx==0.28.1
 openai==1.57.0
+twilio==9.3.7
 google-api-python-client==2.151.0
 google-auth==2.36.0
 google-auth-oauthlib==1.2.1

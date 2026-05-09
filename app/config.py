@@ -14,18 +14,16 @@ class Settings(BaseSettings):
     database_url: str
     redis_url: str = "redis://localhost:6379/0"
 
-    meta_app_id: str = ""
-    meta_app_secret: str = ""
-    meta_verify_token: str = ""
-    meta_access_token: str = ""
-    meta_whatsapp_phone_number_id: str = ""
-    meta_business_account_id: str = ""
+    twilio_account_sid: str = ""
+    twilio_auth_token: str = ""
+    twilio_whatsapp_number: str = "whatsapp:+14155238886"
+    twilio_webhook_url: str = ""
 
     openai_api_key: str = ""
     openai_model: str = "gpt-4o"
     openai_daily_budget_usd: float = 20.0
 
-    google_calendar_credentials_path: str = "./google_credentials.json"
+    google_calendar_credentials_path: str = "./secrets/google-calendar-credentials.json"
     google_calendar_id: str = "primary"
 
     slack_webhook_url: str = ""
