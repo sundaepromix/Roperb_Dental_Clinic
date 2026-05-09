@@ -1,0 +1,32 @@
+# Web framework
+fastapi==0.115.5
+uvicorn[standard]==0.32.1
+python-multipart==0.0.19
+
+# Config & validation
+pydantic==2.10.3
+pydantic-settings==2.6.1
+
+# Database
+sqlalchemy[asyncio]==2.0.36
+asyncpg==0.30.0
+alembic==1.14.0
+
+# Queue & cache
+arq==0.26.3
+redis==5.2.0
+
+# HTTP & external APIs
+httpx==0.28.1
+openai==1.57.0
+google-api-python-client==2.151.0
+google-auth==2.36.0
+google-auth-oauthlib==1.2.1
+
+# Admin UI
+jinja2==3.1.4
+itsdangerous==2.2.0
+
+# Observability
+structlog==24.4.0
+sentry-sdk[fastapi]==2.19.2
